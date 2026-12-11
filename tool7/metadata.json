@@ -1,0 +1,8 @@
+{
+  "name": "ApkPatcher",
+  "description": "Android companion & inspector for ApkPatcher: inspect APK/APKS/APKM/XAPK archives, verify X.509 certificates & Network Security Configs, and submit jobs to an ApkPatcher WebUI server.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
